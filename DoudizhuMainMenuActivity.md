@@ -22,5 +22,6 @@ Lgegao/laoyoupuker/games/doudizhu/activity/cp;
                        返回到:
                        Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuMainMenuActivity;->OnActivityResult()
                            Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuMainMenuActivity;->startBluetoothService()V
+                               ->startService# Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuBluetoothService
 
 Lgegao/laoyoupuker/games/doudizhu/activity/dr; # 进度条
