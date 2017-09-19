@@ -18,4 +18,4 @@ Lgegao/laoyoupuker/games/doudizhu/activity/cp;
                    Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuSelectNetworkModeActivity;->openBluetooth()V
                        this->registerBroadcastReceiver(j,"android.bluetooth.adapter.action.STATE_CHANGED"), # j = new Lgegao/laoyoupuker/games/doudizhu/activity/dr
 
-Lgegao/laoyoupuker/games/doudizhu/activity/dr;
+Lgegao/laoyoupuker/games/doudizhu/activity/dr; # 进度条
