@@ -16,3 +16,6 @@ Lgegao/laoyoupuker/games/doudizhu/activity/cp;
                        ->setResult()  #退出
                Lgegao/laoyoupuker/games/doudizhu/activity/du .supre android.view.View$OnClickListener;->onClick()
                    Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuSelectNetworkModeActivity;->openBluetooth()V
+                       this->registerBroadcastReceiver(j,"android.bluetooth.adapter.action.STATE_CHANGED"), # j = new Lgegao/laoyoupuker/games/doudizhu/activity/dr
+
+Lgegao/laoyoupuker/games/doudizhu/activity/dr;
