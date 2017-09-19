@@ -18,6 +18,9 @@ Lgegao/laoyoupuker/games/doudizhu/activity/cp;
                    Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuSelectNetworkModeActivity;->openBluetooth()V
                        this->registerBroadcastReceiver(j,"android.bluetooth.adapter.action.STATE_CHANGED"), # j = new Lgegao/laoyoupuker/games/doudizhu/activity/dr .supre L..broadcastreveiver
                    Lgegao/laoyoupuker/games/doudizhu/activity/dr;->onReceive()
-                       Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuSelectNetworkModeActivity;->BackPress(I)  # 模式选择窗体设置结果为1，蓝牙等于1，wifi等于2   
+                       Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuSelectNetworkModeActivity;->BackPress(I)  # 模式选择窗体设置结果为1，蓝牙等于1，wifi等于2
+                       返回到:
+                       Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuMainMenuActivity;->OnActivityResult()
+                           Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuMainMenuActivity;->startBluetoothService()V
 
 Lgegao/laoyoupuker/games/doudizhu/activity/dr; # 进度条
