@@ -10,3 +10,7 @@ gegao/laoyoupuker/games/doudizhu/activity/cp;
     ->handleMessage()
         # 选择网络模式
         ->startActivityForResult()
+           Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuSelectNetworkModeActivity
+               Lgegao/laoyoupuker/games/doudizhu/activity/dt .supre android.view.View&OnClickListener;->onClick()
+           gegao/laoyoupuker/games/doudizhu/activity/DoudizhuSelectNetworkModeActivity;->BackPress(I)V
+               ->setResult()  #退出
