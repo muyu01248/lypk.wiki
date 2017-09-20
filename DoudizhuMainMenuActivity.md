@@ -26,4 +26,7 @@ Lgegao/laoyoupuker/games/doudizhu/activity/cp;
                                ->bindService(L...ei .implement .implements Landroid/content/ServiceConnection;) 
                            Lei;->onServiceConnected()
                                Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuServerListActivity;->startActivityBluetooth()
-Lgegao/laoyoupuker/games/doudizhu/activity/dr; # 进度条
+
+# 服务器列表窗体::创建房间
+gegao/laoyoupuker/games/doudizhu/activity/DoudizhuServerListActivity;->startGameServer()V
+    Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuBluetoothService;->startServer()V
