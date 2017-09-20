@@ -23,5 +23,7 @@ Lgegao/laoyoupuker/games/doudizhu/activity/cp;
                        Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuMainMenuActivity;->OnActivityResult()
                            Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuMainMenuActivity;->startBluetoothService()V
                                ->startService# Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuBluetoothService
-
+                               ->bindService(L...ei .implement .implements Landroid/content/ServiceConnection;) 
+                           Lei;->onServiceConnected()
+                               Lgegao/laoyoupuker/games/doudizhu/activity/DoudizhuServerListActivity;->startActivityBluetooth()
 Lgegao/laoyoupuker/games/doudizhu/activity/dr; # 进度条
